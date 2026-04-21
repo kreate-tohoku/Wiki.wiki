@@ -4,7 +4,7 @@ Wikiに参加したい場合は追加したい場合はオーナーに訪ねて�
 
 ## オーナーの方へ
 
-> この操作は、Ownerのユーザーしかできません。
+> 下記の操作は、Ownerのユーザーしかできません。
 
 ### 新しいメンバーを追加する方法
 1. [こちらのリンク](https://github.com/orgs/kreate-tohoku/people)からInvite memberを押して招待します。
