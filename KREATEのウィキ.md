@@ -3,3 +3,5 @@ Welcome to the Wiki!
 - あいうえお
 
 We are KR8.
+
+マジヤバイ
