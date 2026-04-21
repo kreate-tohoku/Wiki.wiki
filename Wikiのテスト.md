@@ -6,4 +6,6 @@ We are KR8.
 
 マジヤバイ
 
+<img width="500" height="500" alt="acon" src="https://github.com/user-attachments/assets/3b5010d6-2bc6-4e97-9a28-8f2b8db7382d" />
+
 [リンクテスト](https://github.com/kreate-tohoku/Wiki/wiki/%E3%81%93%E3%81%AEwiki%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
