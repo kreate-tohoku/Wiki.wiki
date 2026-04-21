@@ -1,11 +1,11 @@
 ## オーナーの方へ
 
-新しいメンバーを追加する方法
+### 新しいメンバーを追加する方法
 1. [こちらのリンク](https://github.com/orgs/kreate-tohoku/people)からInvite memberを押して招待します。
 2. 基本的にユーザーの権限を聞かれるので、**Member**として招待してください。
 
 
-権限の委任の方法：
+### このページの編集権限の委任の方法
 
 1. [Settings](https://github.com/kreate-tohoku/Wiki/settings) を開く
 2. 左メニューの Collaborators & teams を開く
